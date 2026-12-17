@@ -1,0 +1,438 @@
+{
+  "header": [
+    {
+      "label": "Acil Durum Onarımları",
+      "href": "/services/",
+      "type": "emergency",
+      "children": [
+        {
+          "label": "Şarj tutmayan batarya",
+          "href": "/services/sarj-tutmayan-batarya/"
+        },
+        {
+          "label": "Dokunmatik ekran onarımı",
+          "href": "/services/dokunmatik-ekran-onarimi/"
+        },
+        {
+          "label": "Ekran kablosu ve bağlantı",
+          "href": "/services/ekran-kablosu-ve-baglanti/"
+        },
+        {
+          "label": "Görüntü arızaları",
+          "href": "/services/goruntu-arizalari/"
+        },
+        {
+          "label": "Çatlak ekran onarımı",
+          "href": "/services/catlak-ekran-onarimi/"
+        },
+        {
+          "label": "Uyumlu batarya seçimi",
+          "href": "/services/uyumlu-batarya-secimi/"
+        },
+        {
+          "label": "Ekran değişimi",
+          "href": "/services/ekran-degisimi/"
+        },
+        {
+          "label": "Ekran tamiri",
+          "href": "/services/ekran-tamiri/"
+        },
+        {
+          "label": "Batarya değişimi",
+          "href": "/services/batarya-degisimi/"
+        },
+        {
+          "label": "Batarya sağlık kontrolü",
+          "href": "/services/batarya-saglik-kontrolu/"
+        },
+        {
+          "label": "Şişmiş batarya",
+          "href": "/services/sismis-batarya/"
+        }
+      ]
+    },
+    {
+      "label": "Onarımlar ve Kurulumlar",
+      "href": "/services/",
+      "type": "repairs",
+      "children": [
+        {
+          "label": "Şarj tutmayan batarya",
+          "href": "/services/sarj-tutmayan-batarya/",
+          "children": [
+            {
+              "label": "Şarj olmama",
+              "href": "/services/sarj-tutmayan-batarya/#sarj-olmama"
+            },
+            {
+              "label": "Çabuk bitme",
+              "href": "/services/sarj-tutmayan-batarya/#cabuk-bitme"
+            },
+            {
+              "label": "Yüzde atlama",
+              "href": "/services/sarj-tutmayan-batarya/#yuzde-atlama"
+            },
+            {
+              "label": "Aniden kapanma",
+              "href": "/services/sarj-tutmayan-batarya/#aniden-kapanma"
+            },
+            {
+              "label": "Batarya testi",
+              "href": "/services/sarj-tutmayan-batarya/#batarya-testi"
+            },
+            {
+              "label": "Değişim",
+              "href": "/services/sarj-tutmayan-batarya/#degisim"
+            }
+          ]
+        },
+        {
+          "label": "Dokunmatik ekran onarımı",
+          "href": "/services/dokunmatik-ekran-onarimi/",
+          "children": [
+            {
+              "label": "Dokunma tepkisi",
+              "href": "/services/dokunmatik-ekran-onarimi/#dokunma-tepkisi"
+            },
+            {
+              "label": "Cam değişimi",
+              "href": "/services/dokunmatik-ekran-onarimi/#cam-degisimi"
+            },
+            {
+              "label": "Dijitizer kontrolü",
+              "href": "/services/dokunmatik-ekran-onarimi/#dijitizer-kontrolu"
+            },
+            {
+              "label": "Kalibrasyon",
+              "href": "/services/dokunmatik-ekran-onarimi/#kalibrasyon"
+            },
+            {
+              "label": "Çizik onarımı",
+              "href": "/services/dokunmatik-ekran-onarimi/#cizik-onarimi"
+            },
+            {
+              "label": "Test",
+              "href": "/services/dokunmatik-ekran-onarimi/#test"
+            }
+          ]
+        },
+        {
+          "label": "Ekran kablosu ve bağlantı",
+          "href": "/services/ekran-kablosu-ve-baglanti/",
+          "children": [
+            {
+              "label": "Ekran kablosu kontrolü",
+              "href": "/services/ekran-kablosu-ve-baglanti/#ekran-kablosu-kontrolu"
+            },
+            {
+              "label": "Konnektör onarımı",
+              "href": "/services/ekran-kablosu-ve-baglanti/#konnektor-onarimi"
+            },
+            {
+              "label": "Arka ışık bağlantısı",
+              "href": "/services/ekran-kablosu-ve-baglanti/#arka-isik-baglantisi"
+            },
+            {
+              "label": "Görüntü sinyali",
+              "href": "/services/ekran-kablosu-ve-baglanti/#goruntu-sinyali"
+            },
+            {
+              "label": "Kablo değişimi",
+              "href": "/services/ekran-kablosu-ve-baglanti/#kablo-degisimi"
+            },
+            {
+              "label": "Bağlantı testi",
+              "href": "/services/ekran-kablosu-ve-baglanti/#baglanti-testi"
+            }
+          ]
+        },
+        {
+          "label": "Görüntü arızaları",
+          "href": "/services/goruntu-arizalari/",
+          "children": [
+            {
+              "label": "Görüntü gelmeme",
+              "href": "/services/goruntu-arizalari/#goruntu-gelmeme"
+            },
+            {
+              "label": "Kararma",
+              "href": "/services/goruntu-arizalari/#kararma"
+            },
+            {
+              "label": "Titreme",
+              "href": "/services/goruntu-arizalari/#titreme"
+            },
+            {
+              "label": "Renk bozukluğu",
+              "href": "/services/goruntu-arizalari/#renk-bozuklugu"
+            },
+            {
+              "label": "Çizgi oluşması",
+              "href": "/services/goruntu-arizalari/#cizgi-olusmasi"
+            },
+            {
+              "label": "Arka ışık sorunu",
+              "href": "/services/goruntu-arizalari/#arka-isik-sorunu"
+            }
+          ]
+        },
+        {
+          "label": "Çatlak ekran onarımı",
+          "href": "/services/catlak-ekran-onarimi/",
+          "children": [
+            {
+              "label": "Çatlak cam",
+              "href": "/services/catlak-ekran-onarimi/#catlak-cam"
+            },
+            {
+              "label": "Kırık panel",
+              "href": "/services/catlak-ekran-onarimi/#kirik-panel"
+            },
+            {
+              "label": "Çizik ekran",
+              "href": "/services/catlak-ekran-onarimi/#cizik-ekran"
+            },
+            {
+              "label": "Leke ve renk bozulması",
+              "href": "/services/catlak-ekran-onarimi/#leke-ve-renk-bozulmasi"
+            },
+            {
+              "label": "Dokunmatik sorunu",
+              "href": "/services/catlak-ekran-onarimi/#dokunmatik-sorunu"
+            },
+            {
+              "label": "Ön kontrol",
+              "href": "/services/catlak-ekran-onarimi/#on-kontrol"
+            }
+          ]
+        },
+        {
+          "label": "Uyumlu batarya seçimi",
+          "href": "/services/uyumlu-batarya-secimi/",
+          "children": [
+            {
+              "label": "Model uyumu",
+              "href": "/services/uyumlu-batarya-secimi/#model-uyumu"
+            },
+            {
+              "label": "Bağlantı tipi",
+              "href": "/services/uyumlu-batarya-secimi/#baglanti-tipi"
+            },
+            {
+              "label": "Kapasite seçimi",
+              "href": "/services/uyumlu-batarya-secimi/#kapasite-secimi"
+            },
+            {
+              "label": "Şarj değeri",
+              "href": "/services/uyumlu-batarya-secimi/#sarj-degeri"
+            },
+            {
+              "label": "Batarya kontrolü",
+              "href": "/services/uyumlu-batarya-secimi/#batarya-kontrolu"
+            },
+            {
+              "label": "Değişim",
+              "href": "/services/uyumlu-batarya-secimi/#degisim"
+            }
+          ]
+        },
+        {
+          "label": "Ekran değişimi",
+          "href": "/services/ekran-degisimi/",
+          "children": [
+            {
+              "label": "Ekran paneli değişimi",
+              "href": "/services/ekran-degisimi/#ekran-paneli-degisimi"
+            },
+            {
+              "label": "Çatlak cam değişimi",
+              "href": "/services/ekran-degisimi/#catlak-cam-degisimi"
+            },
+            {
+              "label": "Kırık ekran",
+              "href": "/services/ekran-degisimi/#kirik-ekran"
+            },
+            {
+              "label": "Dokunmatik panel",
+              "href": "/services/ekran-degisimi/#dokunmatik-panel"
+            },
+            {
+              "label": "Ekran çerçevesi",
+              "href": "/services/ekran-degisimi/#ekran-cercevesi"
+            },
+            {
+              "label": "Değişim sonrası test",
+              "href": "/services/ekran-degisimi/#degisim-sonrasi-test"
+            }
+          ]
+        },
+        {
+          "label": "Ekran tamiri",
+          "href": "/services/ekran-tamiri/",
+          "children": [
+            {
+              "label": "Ekran değişimi",
+              "href": "/services/ekran-tamiri/#ekran-degisimi"
+            },
+            {
+              "label": "Çatlak ekran onarımı",
+              "href": "/services/ekran-tamiri/#catlak-ekran-onarimi"
+            },
+            {
+              "label": "Görüntü gelmeme",
+              "href": "/services/ekran-tamiri/#goruntu-gelmeme"
+            },
+            {
+              "label": "Çizgi ve leke sorunu",
+              "href": "/services/ekran-tamiri/#cizgi-ve-leke-sorunu"
+            },
+            {
+              "label": "Arka ışık arızası",
+              "href": "/services/ekran-tamiri/#arka-isik-arizasi"
+            },
+            {
+              "label": "Ekran kablosu kontrolü",
+              "href": "/services/ekran-tamiri/#ekran-kablosu-kontrolu"
+            }
+          ]
+        },
+        {
+          "label": "Batarya değişimi",
+          "href": "/services/batarya-degisimi/",
+          "children": [
+            {
+              "label": "Batarya değişimi",
+              "href": "/services/batarya-degisimi/#batarya-degisimi"
+            },
+            {
+              "label": "Şişmiş batarya",
+              "href": "/services/batarya-degisimi/#sismis-batarya"
+            },
+            {
+              "label": "Şarj tutmama",
+              "href": "/services/batarya-degisimi/#sarj-tutmama"
+            },
+            {
+              "label": "Erken bitme",
+              "href": "/services/batarya-degisimi/#erken-bitme"
+            },
+            {
+              "label": "Batarya sağlık kontrolü",
+              "href": "/services/batarya-degisimi/#batarya-saglik-kontrolu"
+            },
+            {
+              "label": "Uyumlu batarya seçimi",
+              "href": "/services/batarya-degisimi/#uyumlu-batarya-secimi"
+            }
+          ]
+        },
+        {
+          "label": "Batarya sağlık kontrolü",
+          "href": "/services/batarya-saglik-kontrolu/",
+          "children": [
+            {
+              "label": "Kapasite testi",
+              "href": "/services/batarya-saglik-kontrolu/#kapasite-testi"
+            },
+            {
+              "label": "Şarj süresi",
+              "href": "/services/batarya-saglik-kontrolu/#sarj-suresi"
+            },
+            {
+              "label": "Şişme kontrolü",
+              "href": "/services/batarya-saglik-kontrolu/#sisme-kontrolu"
+            },
+            {
+              "label": "Döngü bilgisi",
+              "href": "/services/batarya-saglik-kontrolu/#dongu-bilgisi"
+            },
+            {
+              "label": "Kullanım raporu",
+              "href": "/services/batarya-saglik-kontrolu/#kullanim-raporu"
+            },
+            {
+              "label": "Değişim önerisi",
+              "href": "/services/batarya-saglik-kontrolu/#degisim-onerisi"
+            }
+          ]
+        },
+        {
+          "label": "Şişmiş batarya",
+          "href": "/services/sismis-batarya/",
+          "children": [
+            {
+              "label": "Şişme tespiti",
+              "href": "/services/sismis-batarya/#sisme-tespiti"
+            },
+            {
+              "label": "Güvenli söküm",
+              "href": "/services/sismis-batarya/#guvenli-sokum"
+            },
+            {
+              "label": "Batarya değişimi",
+              "href": "/services/sismis-batarya/#batarya-degisimi"
+            },
+            {
+              "label": "Şarj kontrolü",
+              "href": "/services/sismis-batarya/#sarj-kontrolu"
+            },
+            {
+              "label": "Kasa kontrolü",
+              "href": "/services/sismis-batarya/#kasa-kontrolu"
+            },
+            {
+              "label": "Kullanım önerisi",
+              "href": "/services/sismis-batarya/#kullanim-onerisi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Hakkımızda",
+      "href": "/about/",
+      "type": "about",
+      "children": [
+        {
+          "label": "Bize Ulaşın",
+          "href": "/contact/"
+        },
+        {
+          "label": "Hakkımızda",
+          "href": "/about/"
+        },
+        {
+          "label": "Haberler ve Güncellemeler",
+          "href": "/blog/"
+        }
+      ]
+    },
+    {
+      "label": "Tüm İşlemler",
+      "href": "/services/",
+      "type": "allTrades"
+    }
+  ],
+  "footer": [
+    {
+      "label": "Acil Durum Onarımları",
+      "href": "/services/"
+    },
+    {
+      "label": "Hizmetlerimiz",
+      "href": "/services/"
+    },
+    {
+      "label": "Hakkımızda",
+      "href": "/about/"
+    },
+    {
+      "label": "Haberler",
+      "href": "/blog/"
+    },
+    {
+      "label": "Bize Ulaşın",
+      "href": "/contact/"
+    }
+  ]
+}

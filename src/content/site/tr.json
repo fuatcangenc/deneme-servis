@@ -1,0 +1,514 @@
+{
+  "meta": {
+    "title": "Deneme Servis | İstanbul'da Laptop Ekran Tamiri ve Batarya Değişimi",
+    "description": "İstanbul'da laptop ekran tamiri ve batarya değişimi. Arızayı anlatın, randevu verelim; ekranınız veya bataryanız elden geçsin. Tek noktadan, tek dille hizmet.",
+    "locale": "tr_TR"
+  },
+  "topbar": {
+    "notice": "Haftanın 7 günü randevu",
+    "hours": "Pazartesi–Pazar, randevu ile"
+  },
+  "nav": {
+    "emergency": "Ekran tamiri",
+    "repairs": "Batarya değişimi",
+    "renovations": "Tamir süreci",
+    "landlords": "Sık sorulanlar",
+    "commercial": "Kurumsal kullanım",
+    "about": "Hakkımızda",
+    "allTrades": "Tüm hizmetler",
+    "openMenu": "Menüyü aç",
+    "primary": "Birincil"
+  },
+  "promo": {
+    "strong": "Ekranınız mı kırıldı?",
+    "text": "Modelinizi söyleyin, ekran tamiri için randevu verelim"
+  },
+  "actions": {
+    "call": "Bizi arayın",
+    "booking": "Randevu talep et",
+    "viewServices": "Tüm hizmetlerimizi görüntüleyin",
+    "readArticle": "Makaleyi Oku",
+    "viewAllArticles": "Tüm makaleleri görüntüle",
+    "subscribe": "Abone ol",
+    "contact": "Bize ulaşın",
+    "backHome": "Ana sayfaya geri dön",
+    "sendRequest": "İstek gönder",
+    "whatsapp": "WhatsApp"
+  },
+  "hero": {
+    "title": "Deneme Servis.\nİstanbul'da laptop tamiri.",
+    "text": "Ekran tamiri ve batarya değişimi. Laptopunuzu anlatın, gerisini bize bırakın.",
+    "image": "/repair/hero-desktop.webp",
+    "mobileImage": "/repair/hero-mobile.webp",
+    "formLabel": "Şu konuda yardım istiyorum",
+    "formValue": "ekran",
+    "formCta": "Randevu talep et",
+    "features": [
+      {
+        "label": "Haftanın 7 Günü Randevu"
+      },
+      {
+        "label": "Ekran ve Batarya"
+      },
+      {
+        "label": "Modelinize Göre İşlem"
+      },
+      {
+        "label": "Tek Noktadan Hizmet"
+      }
+    ]
+  },
+  "services": {
+    "label": "HİZMETLERİMİZ",
+    "title": "Laptopunuz için iki temel iş",
+    "intro": "Çatlak ekran, biten batarya. İkisi de bizim işimiz. Modelinizi söyleyin, hangi işlem gerektiğini birlikte belirleyelim.",
+    "explore": "Keşfet",
+    "empty": "Aradığınız hizmeti göremiyor musunuz?",
+    "emptyCta": "Tüm hizmetlerimizi görüntüleyin",
+    "badge": "Hizmet",
+    "whatWeDo": "ne yapıyoruz",
+    "whatToExpect": "Ne beklenebilir?",
+    "bookTitle": "Randevu oluşturun",
+    "bookText": "Bize laptopunuzun markasını ve sorunu anlatın; size uygun bir randevu saati önerelim."
+  },
+  "emergency": {
+    "title": "Ekran mı kırıldı, batarya mı bitti?\nBuradayız",
+    "text": "Laptopunuzu getirin ya da randevu alın. Önce arızaya bakalım, sonra işlemi anlatalım.",
+    "textStrong": "Modelinizi söyleyin,",
+    "image": "/repair/cta-van.webp",
+    "imageAlt": "Deneme Servis aracı İstanbul sokağında"
+  },
+  "testimonials": {
+    "label": "YORUMLAR",
+    "title": "Müşterilerimizin söyledikleri...",
+    "intro": "Gerçek insanlar, gerçek yorumlar. olmaktan gurur duyuyoruz",
+    "introStrong": "Mükemmel olarak değerlendirildi",
+    "introAfter": "Trustpilot'taki müşterilerimiz tarafından.",
+    "items": []
+  },
+  "stats": {
+    "title": "Rakamlarımız kendi adına konuşuyor...",
+    "items": [
+      {
+        "value": "7 gün",
+        "text": "Haftanın her günü randevu veriyoruz. Hafta sonu da bize ulaşabilirsiniz.",
+        "image": "/repair/stats-tools.webp"
+      },
+      {
+        "value": "2 hizmet",
+        "text": "Ekran tamiri ve batarya değişimi. İkisi de tek çatı altında.",
+        "image": "/repair/stats-van.webp"
+      },
+      {
+        "value": "4 adım",
+        "text": "Anlatın, randevu alın, kontrole getirin, laptopunuzu teslim alın.",
+        "image": "/repair/stats-engineer.webp"
+      }
+    ],
+    "accreditations": [
+      {
+        "name": "Ekran",
+        "note": "Tamir\nve değişim"
+      },
+      {
+        "name": "Batarya",
+        "note": "Değişim"
+      },
+      {
+        "name": "Randevu",
+        "note": "Haftanın 7 günü"
+      },
+      {
+        "name": "Model",
+        "note": "Marka ve modele göre"
+      },
+      {
+        "name": "Süreç",
+        "note": "Önce kontrol, sonra işlem"
+      },
+      {
+        "name": "Teslim",
+        "note": "Laptopunuz teslim edilir"
+      }
+    ]
+  },
+  "locations": {
+    "wordmark": "İstanbul için\ntamir",
+    "title": "Hizmet verdiğimiz alanlar",
+    "text": "Başlamaya hazır mısınız? Semtinizi girin veya",
+    "linkLabel": "tüm konumları görüntüle",
+    "linkHref": "/locations/",
+    "placeholder": "İlçe veya semt girin",
+    "cta": "Ara",
+    "image": "/repair/london-van.webp",
+    "imageAlt": "Deneme Servis aracı ve İstanbul silueti",
+    "badge": "Hizmet alanları",
+    "intro": "İstanbul'da laptop ekran tamiri ve batarya değişimi yapıyoruz. Semtinizi seçin; randevu saatlerini ve bize nasıl ulaşacağınızı görün.",
+    "areas": "Hizmet alanları",
+    "servicesIn": "{place} bölgesinde sunduğumuz hizmetler",
+    "whereWeOffer": "{service} hizmetini nerede veriyoruz?",
+    "faq": "Sık sorulan sorular",
+    "directions": "Yol tarifleri ve yerel ayrıntılar",
+    "all": "Tüm alanları görüntüle",
+    "postcode": "İlçe veya semt girin",
+    "search": "Ara",
+    "bandTitle": "İstanbul'un her iki yakasında hizmet"
+  },
+  "why": {
+    "eyebrow": "NEDEN DENEME SERVİS?",
+    "title": "Laptopunuz için doğru adres",
+    "items": [
+      {
+        "title": "Haftanın 7 Günü",
+        "text": "Hafta içi ya da hafta sonu, randevu için ulaşabilirsiniz.",
+        "image": "/repair/why-247.webp"
+      },
+      {
+        "title": "İki Temel Hizmet",
+        "text": "Ekran tamiri ve batarya değişimi. Başka işe gerek yok, odağımız bu.",
+        "image": "/repair/why-response.webp"
+      },
+      {
+        "title": "Modele Göre İşlem",
+        "text": "Laptopunuzun markasını ve modelini söyleyin; hangi işlemin gerektiğini birlikte netleştirelim.",
+        "image": "/repair/why-experience.webp"
+      },
+      {
+        "title": "Baştan Anlatırız",
+        "text": "Ne yapılacağını, ne kadar süreceğini önceden konuşuruz. Sürpriz yok.",
+        "image": "/repair/why-prices.webp"
+      }
+    ]
+  },
+  "offer": {
+    "title": "Ekran tamiri mi, batarya mı?",
+    "text": "Laptopunuzun markasını ve modelini iletin; ekran tamiri ya da batarya değişimi için size uygun randevuyu planlayalım.",
+    "note": "Model bilgisi işlem için gereklidir.",
+    "cta": "DAHA FAZLA BİLGİ EDİNİN",
+    "badgeTop": "İKİ",
+    "badgeBig": "2",
+    "badgeBottom": "HİZMET",
+    "image": "/repair/offer-bathroom.webp",
+    "imageAlt": "Tamir için hazırlanmış bir laptop"
+  },
+  "blog": {
+    "title": "En son haberler ve güncellemeler",
+    "text": "Laptop bakımı hakkında tavsiye mi arıyorsunuz? Yararlı ipuçlarımızı okuyun ve Deneme Servis ile güncel kalın.",
+    "cta": "Tüm makaleleri görüntüle",
+    "read": "Makaleyi Oku",
+    "readTime": "dk okuma",
+    "empty": "Henüz makale yok."
+  },
+  "finalCta": {
+    "title": "Randevu için buradayız",
+    "text": "Laptopunuzun ekranı mı kırıldı, bataryası mı bitti? Anlatın, birlikte bakalım. Şimdi arayın",
+    "textStrong": "ya da formu doldurun, randevunuzu planlayalım.",
+    "image": "/repair/cta-help.webp",
+    "imageAlt": "Deneme Servis danışmanı aramayı yanıtlıyor"
+  },
+  "contact": {
+    "label": "İLETİŞİM",
+    "title": "Randevu alın",
+    "intro": "Bize laptopunuzun markasını ve sorunu anlatın. Haftanın her günü mesajlarınıza dönüyoruz, size uygun randevu saatini öneriyoruz.",
+    "form": {
+      "name": "Adınız",
+      "phone": "Telefon numarası",
+      "email": "E-posta adresi",
+      "postcode": "İlçe veya semt",
+      "service": "Hangi konuda yardıma ihtiyacınız var?",
+      "message": "Biraz daha anlatın: laptop markası, modeli, sorun",
+      "submit": "İstek gönder",
+      "note": "Bu ayrıntıları yalnızca randevunuzu planlamak için kullanırız."
+    },
+    "details": [
+      {
+        "label": "Telefon",
+        "value": "Telefonla arayın"
+      },
+      {
+        "label": "E-posta",
+        "value": "Formdan yazın"
+      },
+      {
+        "label": "Adres",
+        "value": "İstanbul"
+      },
+      {
+        "label": "Saatler",
+        "value": "Haftanın 7 günü, randevu ile"
+      }
+    ]
+  },
+  "about": {
+    "label": "HAKKIMIZDA",
+    "title": "Laptopta iki iş, tek adres",
+    "intro": "Ekran tamiri ve batarya değişimi yapıyoruz. Laptopunuzu getirin, arızaya birlikte bakalım; ne yapılacağını işlem öncesi konuşuruz.",
+    "image": "/repair/why-247.webp",
+    "imageAlt": "Laptopunu Deneme Servis'e teslim eden müşteri",
+    "values": [
+      {
+        "title": "İki iş, tek adres",
+        "text": "Ekran tamiri ve batarya değişimi aynı yerde. Bir iş için ikinci bir servise gitmenize gerek yok."
+      },
+      {
+        "title": "Başlamadan önce anlatırız",
+        "text": "Ekran mı batarya mı, birlikte belirleriz. Onayınız olmadan cihaza dokunmayız."
+      },
+      {
+        "title": "Temiz teslim",
+        "text": "Laptopunuz çalışır halde, tozlanmadan geri döner. Cihazınıza kendi cihazımız gibi bakarız."
+      }
+    ],
+    "numbers": [
+      {
+        "value": "2",
+        "text": "Hizmet: ekran tamiri, batarya değişimi"
+      },
+      {
+        "value": "7",
+        "text": "Haftanın her günü ulaşabilirsiniz"
+      },
+      {
+        "value": "1",
+        "text": "Telefonla arayın, gerisi kolay"
+      },
+      {
+        "value": "3",
+        "text": "Adım: getir, bakalım, teslim al"
+      }
+    ]
+  },
+  "pages": {
+    "services": {
+      "label": "HİZMETLERİMİZ",
+      "title": "İki temel iş: ekran ve batarya",
+      "intro": "Ekran tamiri ve batarya değişimi yapıyoruz. Cihazınızı görmeden tahmin yürütmeyiz; hangi işin gerektiğini birlikte belirleriz."
+    },
+    "blog": {
+      "label": "HABER",
+      "title": "Haberler ve notlar",
+      "intro": "Laptop bakımı ve kullanımı üzerine kısa notlar."
+    },
+    "about": {
+      "label": "HAKKIMIZDA",
+      "title": "Deneme Servis Hakkında",
+      "intro": "İstanbul'da laptop ekran tamiri ve batarya değişimi yapan servis."
+    },
+    "contact": {
+      "label": "İLETİŞİM",
+      "title": "Bize ulaşın",
+      "intro": "Arayın, e-posta gönderin veya formu doldurun; en kısa sürede dönüş yaparız."
+    },
+    "search": {
+      "label": "ARA",
+      "title": "Ara",
+      "intro": "Bir hizmet ya da sayfa bulun."
+    },
+    "locations": {
+      "label": "HİZMET ALANLARI",
+      "title": "Hizmet verdiğimiz alanlar",
+      "intro": "İstanbul içinde ekran ve batarya işleri için yanınızdayız."
+    }
+  },
+  "footer": {
+    "newsletterTitle": "Duyuruları ve kısa notları e-postanıza gönderelim",
+    "emailPlaceholder": "E-posta adresi",
+    "subscribe": "Abone ol",
+    "address": "Deneme Servis\nİstanbul",
+    "columns": [
+      {
+        "title": "Acil İşler",
+        "links": [
+          {
+            "label": "Şarj tutmayan batarya",
+            "href": "/services/sarj-tutmayan-batarya/"
+          },
+          {
+            "label": "Dokunmatik ekran onarımı",
+            "href": "/services/dokunmatik-ekran-onarimi/"
+          },
+          {
+            "label": "Ekran kablosu ve bağlantı",
+            "href": "/services/ekran-kablosu-ve-baglanti/"
+          },
+          {
+            "label": "Görüntü arızaları",
+            "href": "/services/goruntu-arizalari/"
+          },
+          {
+            "label": "Çatlak ekran onarımı",
+            "href": "/services/catlak-ekran-onarimi/"
+          },
+          {
+            "label": "Uyumlu batarya seçimi",
+            "href": "/services/uyumlu-batarya-secimi/"
+          },
+          {
+            "label": "Ekran değişimi",
+            "href": "/services/ekran-degisimi/"
+          },
+          {
+            "label": "Ekran tamiri",
+            "href": "/services/ekran-tamiri/"
+          },
+          {
+            "label": "Batarya değişimi",
+            "href": "/services/batarya-degisimi/"
+          },
+          {
+            "label": "Batarya sağlık kontrolü",
+            "href": "/services/batarya-saglik-kontrolu/"
+          },
+          {
+            "label": "Şişmiş batarya",
+            "href": "/services/sismis-batarya/"
+          },
+          {
+            "label": "Tüm hizmetler",
+            "href": "/services/"
+          }
+        ]
+      },
+      {
+        "title": "Hizmetlerimiz",
+        "links": [
+          {
+            "label": "Şarj tutmayan batarya",
+            "href": "/services/sarj-tutmayan-batarya/"
+          },
+          {
+            "label": "Dokunmatik ekran onarımı",
+            "href": "/services/dokunmatik-ekran-onarimi/"
+          },
+          {
+            "label": "Ekran kablosu ve bağlantı",
+            "href": "/services/ekran-kablosu-ve-baglanti/"
+          },
+          {
+            "label": "Görüntü arızaları",
+            "href": "/services/goruntu-arizalari/"
+          },
+          {
+            "label": "Çatlak ekran onarımı",
+            "href": "/services/catlak-ekran-onarimi/"
+          },
+          {
+            "label": "Uyumlu batarya seçimi",
+            "href": "/services/uyumlu-batarya-secimi/"
+          },
+          {
+            "label": "Ekran değişimi",
+            "href": "/services/ekran-degisimi/"
+          },
+          {
+            "label": "Ekran tamiri",
+            "href": "/services/ekran-tamiri/"
+          },
+          {
+            "label": "Batarya değişimi",
+            "href": "/services/batarya-degisimi/"
+          },
+          {
+            "label": "Batarya sağlık kontrolü",
+            "href": "/services/batarya-saglik-kontrolu/"
+          },
+          {
+            "label": "Şişmiş batarya",
+            "href": "/services/sismis-batarya/"
+          }
+        ]
+      },
+      {
+        "title": "Faydalı Bağlantılar",
+        "links": [
+          {
+            "label": "Bize ulaşın",
+            "href": "/contact/"
+          },
+          {
+            "label": "Hakkımızda",
+            "href": "/about/"
+          },
+          {
+            "label": "Haberler ve notlar",
+            "href": "/blog/"
+          },
+          {
+            "label": "Çalışma saatleri",
+            "href": "/about/"
+          },
+          {
+            "label": "Ekran tamiri",
+            "href": "/contact/"
+          },
+          {
+            "label": "Batarya değişimi",
+            "href": "/contact/"
+          },
+          {
+            "label": "Tüm hizmetler",
+            "href": "/services/"
+          }
+        ]
+      }
+    ],
+    "rights": "Tüm Hakları Saklıdır.",
+    "company": "Deneme Servis | İstanbul",
+    "network": "Deneme Servis"
+  },
+  "notFound": {
+    "title": "Bu sayfa bulunamadı",
+    "text": "Aradığınız sayfa burada yok. Taşınmış ya da bağlantı eskimiş olabilir.",
+    "home": "Ana sayfaya dön"
+  },
+  "mega": {
+    "emergency": {
+      "title": "Laptopunuz mu bozuldu?",
+      "text": "Ekran mı çatladı, batarya mı tutmuyor? Hemen arayın; ne yapılacağını telefonda konuşalım.",
+      "callLabel": "Bizi 7 gün arayabilirsiniz",
+      "image": "/repair/cta-help.webp",
+      "imageAlt": "Telefonla laptop arızası anlatan müşteri"
+    },
+    "repairs": {
+      "label": "TEMEL HİZMETLER",
+      "cta": "Bize ulaşın"
+    },
+    "about": {
+      "title": "Hakkımızda",
+      "text": "İstanbul'da laptop ekran tamiri ve batarya değişimi yapıyoruz. İşimizi sade tutuyoruz: arızayı bul, anlat, onay al, teslim et.",
+      "label": "FAYDALI BAĞLANTILAR",
+      "image": "/repair/cta-help.webp",
+      "imageAlt": "Deneme Servis'ten bilgi alan müşteri"
+    },
+    "allTrades": {
+      "title": "İki iş, tek adres",
+      "text": "Ekran tamiri ve batarya değişimi. İhtiyacınız olanı seçin.",
+      "cta": "Tüm hizmetleri görün"
+    }
+  },
+  "search": {
+    "title": "Ara",
+    "intro": "Bir hizmet ya da sayfa bulun.",
+    "placeholder": "Ekran, batarya veya sayfa arayın",
+    "label": "Sitede arama yapın",
+    "cta": "Ara",
+    "empty": "Eşleşme yok. \"ekran\" ya da \"batarya\" deneyin.",
+    "kindService": "Hizmet",
+    "kindArticle": "Yazı"
+  },
+  "tagline": "İstanbul'da laptop ekran tamiri ve batarya değişimi.",
+  "common": {
+    "home": "Ana sayfa",
+    "services": "Hizmetler",
+    "allServices": "Tüm hizmetler",
+    "allOurServices": "Tüm hizmetlerimiz",
+    "repairsIn": "{place} bölgesinde tamir",
+    "inPlace": "{place} bölgesinde",
+    "allOf": "Tüm {service} hizmetleri",
+    "somethingElse": "Başka bir şey",
+    "prevReviews": "Önceki yorumlar",
+    "nextReviews": "Sonraki yorumlar",
+    "rating": "5 üzerinden {rating}",
+    "serviceIn": "{place} bölgesinde {service}"
+  }
+}
